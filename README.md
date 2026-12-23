@@ -2,7 +2,7 @@
 
 Analysis code for *Abnormalities in aperiodic and spindle activity during non-REM sleep in isolated REM sleep behaviour disorder* (Anderson et al.).
 
-1. Download `iRBD_dataset_deidentified.xlsx` from Zenodo (DOI to be added) into a folder called `data/`.
+1. Download `iRBD_dataset_deidentified.xlsx` from [Zenodo](https://doi.org/10.5281/zenodo.25558231) into a folder called `data/`.
 2. Run (Python 3.13):
 
 ```bash
